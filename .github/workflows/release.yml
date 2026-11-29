@@ -3,7 +3,6 @@ name: Release
 on:
   push:
     tags: ['v*']
-  # Run on main to verify packaging and seed caches that version tags can restore.
   workflow_dispatch:
 
 permissions:
